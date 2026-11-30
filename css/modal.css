@@ -55,10 +55,12 @@
   text-decoration: none;
   font-weight: 600;
 }
+.wh    { background: #ffffff; color: black; transition: all 0.3s; }
 .tg    { background: #ffffff; color: black; transition: all 0.3s; }
 .max   { background: #ffffff; color: black; transition: all 0.3s; }
 .phone { background: #FAD003; color: black; transition: all 0.3s; }
 
+.wh:hover    { background: #e2e2e2; }
 .tg:hover    { background: #e2e2e2; }
 .max:hover   { background: #e2e2e2; }
 .phone:hover { background: #b29c11; }
@@ -86,7 +88,7 @@
     margin-left: 20px;
 }
 
-.tg{
+.wh{
   margin-top: 50px;
 }
 

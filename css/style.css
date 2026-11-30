@@ -22,19 +22,7 @@ html, body{
     position: relative;
 }
 
-.gorood{
-    position: absolute;
-    top: 20px;
-    left: 100px;
-    color: black;
-    border-radius: 50px;
-    font-size: 20px;
-    font-weight: 700;
-    padding: 20px;
 
-    backdrop-filter: blur(3px);
-    background-color: rgba(255, 255, 255, 0.35);
-}
 
 .contentBoxBanner{
     width: 900px;
@@ -604,18 +592,9 @@ html, body{
 
     .contentBoxBanner p{
         margin-top: 10px;
-        font-size: 16px;
-        width: 260px;
+        width: 300px;
     }
 
-    .gorood{
-        top: 20px;
-        left: 30px;
-        border-radius: 50px;
-        font-size: 12px;
-        font-weight: 700;
-        padding: 10px 20px;
-    }
 
     .contentBoxBanner .brbrTR{
         padding: 3px;
@@ -642,7 +621,7 @@ html, body{
     }
 
     #katalog{
-        top: -100px;
+        top: -50px;
     }
 
 
@@ -897,6 +876,14 @@ html, body{
         margin: 0px 10px;
         box-sizing: border-box;
         display: block;
+    }
+
+    #minipekaa{
+        font-size: 18px;
+        font-weight: 800;
+    }
+    .miniPeka{
+        width: 100%;
     }
 
     .abot{

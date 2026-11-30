@@ -15,7 +15,7 @@
         <img src="mamka/logo.webp" alt="">
         <div class="selfer">
             <a href="#katalog">Каталог</a>
-            <a href="#woork">Работы</a>
+            <a href="#woork" >Работы</a>
             <a href="#whyweeb">Преимущества</a>
             <a href="#contact">Контакты</a>
         </div>
@@ -34,10 +34,10 @@
     <div id="m" onclick="if(event.target===this) this.classList.remove('open')">
         <div class="menu">
             <span class="x" onclick="document.getElementById('m').classList.remove('open')">✕</span>
-            <a href="#katalog">Каталог</a>
-            <a href="#woork">Работы</a>
-            <a href="#whyweeb">Преимущества</a>
-            <a href="#contact">Контакты</a>
+            <a href="#katalog" onclick="document.getElementById('m').classList.remove('open')">Каталог</a>
+            <a href="#woork" onclick="document.getElementById('m').classList.remove('open')">Работы</a>
+            <a href="#whyweeb" onclick="document.getElementById('m').classList.remove('open')">Преимущества</a>
+            <a href="#contact" onclick="document.getElementById('m').classList.remove('open')">Контакты</a>
         </div>
     </div>
 
@@ -45,20 +45,10 @@
     <div class="bannerContent">
         <img src="mamka/banner.webp" alt="" class="bnr" id="pcc">
         <img src="mamka/bannerPhone.webp" alt="" class="bnr" id="siphone">
-        <div class="gorood">г. Волгоград</div>
         <div class="contentBoxBanner">
             <h1>Современные световые решения</h1> 
             <div class="gvn">Для потолков и стен</div>
-            <!-- <h1 class="brbrTR" style="
-                background: linear-gradient(180deg, transparent 55%, #DEC313 55%);
-                color: #111;
-                width: fit-content;
-                padding: 0 6px;
-                margin-top: 15px;
-                line-height: 1.15;
-                display: inline-block;
-            ">для потолков и стен</h1> -->
-            <p class="miniPeka">Проектируем, изготавливаем и устанавливаем световые панели</p>
+            <p class="miniPeka" id="minipekaa">Проектируем, изготавливаем и устанавливаем световые панели</p>
             <a onclick="openModal()" style="text-decoration: none;"><button class="getConsult">Получить консультацию ></button></a>
         </div>
     </div>
@@ -284,6 +274,7 @@
 <div id="modal" onclick="if(event.target===this) closeModal()" class="sasa">
     <div class="modal-box">
       <button onclick="closeModal()" class="close">x</button>
+        <a href="https://wa.me/79033727458" target="_blank" class="btn wh">WhatsApp<i class="fa-brands fa-whatsapp"></i></a>
         <a href="https://t.me/yarko34" target="_blank" class="btn tg">Telegram<i class="fa-brands fa-telegram"></i></a>
         <a href="https://max.ru/u/f9LHodD0cOK1H4Kurt722B8frM24HN_c6xOHuMnyUpBgXVfOYznF5wgs-fs" target="_blank" class="btn max">MAX<i class="fa-solid fa-comment-sms"></i></a>
         <a href="tel:+79001234567" class="btn phone" id="huya">Позвонить<i class="fa-solid fa-phone"></i></a>
