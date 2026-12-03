@@ -3,7 +3,7 @@ function openModal(exx) {
 
     if (exx){
         const el = document.getElementById('huya'); 
-        el.style.display = 'none'; // скрыть
+        el.style.display = 'none';
     }
 }
 function closeModal() {

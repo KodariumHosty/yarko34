@@ -25,13 +25,14 @@ html, body{
 }
 
 
-img{
+.photos img{
+    margin-top: 20px;
     cursor: pointer;
     transition: all 0.3s;
     width: 33%;
 }
 
-img:hover{
+.photos img:hover{
     transform: scale(1.03);
 }
 
